@@ -1,0 +1,111 @@
+/* === Elementary Section === */
+.elementary-section {
+  padding: 80px 40px 40px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #cce0ff, #ffffff);
+  text-align: center;
+}
+
+/* === Section Title === */
+.section-title {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  color: #001f4d;
+}
+
+/* === Layout Wrapper === */
+.elementary-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+/* === Grade List Styling === */
+.grade-list {
+  min-width: 220px;
+  text-align: left;
+}
+
+.grade-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.grade-list li {
+  font-size: 1.5rem;
+  background-color: #002b66;
+  color: white;
+  padding: 16px 24px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.grade-list li:hover {
+  background-color: #ffcc00;
+  color: #002b66;
+}
+
+.grade-list li.active {
+  background-color: #ffcc00;
+  color: #002b66;
+  font-weight: bold;
+}
+
+/* === Grade Content Styling === */
+.grade-content {
+  flex: 1;
+  max-width: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* === Centered Display Box === */
+.grade-display {
+  text-align: center;
+  margin-left: 205px;
+  margin-right: auto;
+}
+
+/* === Consistent Image Size === */
+.grade-display img {
+  width: 700px;      
+  height: 350px;          
+  object-fit: cover;       
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  margin-bottom: 22px;
+}
+
+/* === Enlarged Text === */
+.grade-display p {
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: #001f4d;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* === Enroll Button Styling === */
+.enroll-btn {
+  margin-top: 30px;
+  padding: 14px 32px;
+  font-size: 1.2rem;
+  background-color: #020082;
+  color: #001f4d;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.enroll-btn:hover {
+  background-color: #0f009b;
+}

@@ -1,0 +1,169 @@
+/* === Senior High Section === */
+.senior-high {
+  padding: 80px 40px 40px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #e6f0ff, #ffffff);
+  text-align: center;
+}
+
+/* === Section Title === */
+.section-title {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: #001f4d;
+}
+
+/* === Layout Wrapper === */
+.content-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* === Equal Width & Height Columns === */
+.strand-list,
+.strand-image {
+  flex: 1;
+  min-width: 400px;
+  max-width: 600px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* === Strand List Styling === */
+.strand-list h2 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #001f4d;
+}
+
+.strand-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.strand-list li {
+  font-size: 1.3rem;
+  background-color: #002b66;
+  color: white;
+  padding: 18px 24px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.strand-list li:hover {
+  background-color: #ffcc00;
+  color: #002b66;
+}
+
+/* === Enroll Button Under List === */
+.enroll-btn {
+  background-color: #ffcc00;
+  color: #001f4d;
+  padding: 16px 36px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 20px;
+  align-self: center;
+  transition: background-color 0.3s ease;
+}
+
+.enroll-btn:hover {
+  background-color: #e6b800;
+}
+
+/* === Image Container === */
+.strand-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 600px;
+  height: 500px;
+}
+
+/* === Image Styling === */
+.strand-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* === Modal Overlay === */
+.strand-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 31, 77, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+/* === Modal Content Box === */
+.modal-content {
+  background: linear-gradient(to bottom right, #ffffff, #e6f0ff);
+  padding: 60px;
+  border-radius: 16px;
+  max-width: 700px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  font-family: 'Segoe UI', sans-serif;
+  color: #001f4d;
+}
+
+/* === Modal Heading === */
+.modal-content h3 {
+  font-size: 2.4rem;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* === Modal Paragraph === */
+.modal-content p {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+/* === Modal Buttons === */
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* === Close Button Only === */
+.close-btn {
+  background-color: #001f4d;
+  color: white;
+  padding: 14px 32px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  min-width: 160px;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+  background-color: #003080;
+}

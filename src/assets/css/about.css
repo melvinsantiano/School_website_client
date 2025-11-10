@@ -1,0 +1,95 @@
+/* === Shared layout for About views === */
+.about-section {
+    padding: 2rem;
+    color: #004080;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-section h1 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.about-section p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    white-space: pre-line;
+    text-align: justify;
+}
+
+/* === Hymn Section === */
+.hymn-section {
+    width: 100%;
+    background-image: url('@/assets/images/hymn.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #003366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* --- FIX: INCREASE TOP PADDING TO CLEAR FIXED HEADER --- */
+    padding: 150px 1.5rem 300px; /* Increased top padding from 4rem to 90px */
+    /* ---------------------------------------------------- */
+    margin: 0;
+    box-sizing: border-box;
+    /* Adjust min-height calculation based on the new top padding */
+    min-height: calc(100vh - 300px); 
+}
+
+/* === Overlay Box === */
+.hymn-overlay {
+    background: linear-gradient(
+        to bottom right,
+        rgba(230, 240, 255, 0.85),
+        rgba(255, 255, 255, 0.85)
+    );
+    backdrop-filter: blur(6px);
+    padding: 3rem 3rem;
+    border-radius: 16px;
+    max-width: 900px;
+    width: 90%;
+    text-align: center;
+    color: #00264d;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    margin: 50px auto 0; /* Pushes the box down slightly relative to its container */
+}
+
+/* === Hymn Title === */
+.hymn-overlay h1 {
+    font-size: 2.4rem;
+    margin-bottom: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #336699;
+}
+
+/* === Hymn Text === */
+.hymn-lines p {
+    margin: 0.75rem 0;
+    font-size: 1.25rem;
+    line-height: 2;
+    font-weight: 500;
+    color: #336699;
+    text-align: center;
+}
+
+/* === Responsive tweaks === */
+@media (max-width: 768px) {
+    .hymn-overlay {
+        padding: 2rem 1.5rem;
+        width: 95%;
+    }
+
+    .hymn-overlay h1 {
+        font-size: 1.8rem;
+    }
+
+    .hymn-lines p {
+        font-size: 1rem;
+    }
+}
